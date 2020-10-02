@@ -1,2 +1,2 @@
 # Topics
-- Use [[ModernXL|ModernXL.md]] UI theme to build extra-large installers
+- Use [[ModernXL|ModernXL]] UI theme to build extra-large installers
