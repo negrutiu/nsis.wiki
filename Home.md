@@ -1,1 +1,2 @@
-Welcome to the nsis wiki!
+# Topics
+- Use [[ModernXL|ModernXL]] UI theme to build extra-large installers
