@@ -1,5 +1,3 @@
-# `ModernXL` and `ModernXXL`
-
 Two extra-large UI themes are available in NSIS in addition to the builtin `Modern` theme.<br>
 They can be easily integrated in any existing script.
 
