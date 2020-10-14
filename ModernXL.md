@@ -1,4 +1,4 @@
-Two extra-large UI themes are available in NSIS in addition to the builtin `Modern` theme.<br>
+Two extra-large UI themes are available in my NSIS fork, in addition to the builtin `Modern` theme.<br>
 They can be easily integrated in any existing script.
 
 ### Details
